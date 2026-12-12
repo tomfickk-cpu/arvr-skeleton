@@ -15,5 +15,5 @@ export default defineConfig({
     { name: 'WebKit',   use: { browserName: 'webkit' } }
   ],
   outputDir: 'test-results/',
-  reporter: ['list']
+  reporter: [['list']]
 });
